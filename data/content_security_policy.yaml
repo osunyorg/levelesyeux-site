@@ -12,6 +12,8 @@ allowed_domains:
   - "youtu.be"
   - "youtube-nocookie.com"
   - "www.youtube-nocookie.com"
+  - "paymenthub.helloassopay.com"
+  - "helloasso.com"
   - "www.helloasso.com"
   - "9tqt.mjt.lu"
   - "app.mailjet.com"
