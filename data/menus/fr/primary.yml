@@ -361,15 +361,6 @@ items:
   descendants_targets: []
   path: "/events"
   file: content/fr/events/_index.html
-- title: Faire un don
-  slug: faire-un-don
-  target: "/lassociation/faire-un-don/"
-  kind: page
-  new_tab: false
-  children: []
-  descendants_targets: []
-  path: "/pages/lassociation/faire-un-don"
-  file: content/fr/pages/lassociation/faire-un-don/_index.html
 - title: Collectif Attention
   slug: collectif-attention
   target: "/les-actions/federer/collectif-attention/"
@@ -379,4 +370,13 @@ items:
   descendants_targets: []
   path: "/pages/les-actions/federer/collectif-attention"
   file: content/fr/pages/les-actions/federer/collectif-attention/_index.html
+- title: Faire un don
+  slug: faire-un-don
+  target: "/lassociation/faire-un-don/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/lassociation/faire-un-don"
+  file: content/fr/pages/lassociation/faire-un-don/_index.html
 
