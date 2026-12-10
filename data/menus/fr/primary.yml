@@ -142,8 +142,8 @@ items:
   - "/lassociation/on-parle-de-nous/"
   - "/lassociation/pourquoi-lever-les-yeux/"
   - https://www.levelesyeux.com/lassociation/faire-un-don/
-- title: Les actions
-  slug: les-actions
+- title: Nos actions
+  slug: nos-actions
   target: ''
   kind: blank
   new_tab: false
@@ -343,8 +343,8 @@ items:
   - https://www.levelesyeux.com/les-actions/sensibiliser/les-projets-collectifs/le-defi-deconnexion/
   - https://www.levelesyeux.com/les-actions/sensibiliser/les-projets-collectifs/le-projet-plus-de-livres-moins-decrans/
   - https://www.levelesyeux.com/les-actions/sensibiliser/les-projets-collectifs/leve-les-yeux-a-la-maison/
-- title: La lettre d'info
-  slug: la-lettre-d-info
+- title: Lettre d'infos
+  slug: lettre-d-infos
   target: "/lassociation/newsletter/"
   kind: page
   new_tab: false
@@ -352,8 +352,8 @@ items:
   descendants_targets: []
   path: "/pages/lassociation/newsletter"
   file: content/fr/pages/lassociation/newsletter/_index.html
-- title: Le Collectif Attention
-  slug: le-collectif-attention
+- title: Collectif Attention
+  slug: collectif-attention
   target: "/les-actions/federer/collectif-attention/"
   kind: page
   new_tab: false
@@ -361,8 +361,8 @@ items:
   descendants_targets: []
   path: "/pages/les-actions/federer/collectif-attention"
   file: content/fr/pages/les-actions/federer/collectif-attention/_index.html
-- title: L'agenda
-  slug: l-agenda
+- title: Agenda
+  slug: agenda
   target: "/agenda/"
   kind: page
   new_tab: false
