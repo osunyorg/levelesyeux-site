@@ -199,42 +199,12 @@ items:
       descendants_targets: []
       path: "/pages/les-actions/sensibiliser/entreprises"
       file: content/fr/pages/les-actions/sensibiliser/entreprises/_index.html
-    - title: Le jeu Deconnexio
-      slug: le-jeu-deconnexio
-      target: "/lassociation/deconnexio/"
-      kind: page
-      new_tab: false
-      children: []
-      descendants_targets: []
-      path: "/pages/lassociation/deconnexio"
-      file: content/fr/pages/lassociation/deconnexio/_index.html
-    - title: 'Qui se cache derrière tes écrans ? '
-      slug: qui-se-cache-derriere-tes-ecrans
-      target: "/qui-se-cache-derriere-tes-ecrans/"
-      kind: page
-      new_tab: false
-      children: []
-      descendants_targets: []
-      path: "/pages/qui-se-cache-derriere-tes-ecrans"
-      file: content/fr/pages/qui-se-cache-derriere-tes-ecrans/_index.html
-    - title: Références et pédagogie
-      slug: references-et-pedagogie
-      target: "/les-actions/sensibiliser/references-et-pedagogie/"
-      kind: page
-      new_tab: false
-      children: []
-      descendants_targets: []
-      path: "/pages/les-actions/sensibiliser/references-et-pedagogie"
-      file: content/fr/pages/les-actions/sensibiliser/references-et-pedagogie/_index.html
     descendants_targets:
-    - "/lassociation/deconnexio/"
     - "/les-actions/sensibiliser/conferences/"
     - "/les-actions/sensibiliser/entreprises/"
     - "/les-actions/sensibiliser/les-ateliers-pour-les-parents/"
     - "/les-actions/sensibiliser/les-ateliers/"
     - "/les-actions/sensibiliser/les-formations/"
-    - "/les-actions/sensibiliser/references-et-pedagogie/"
-    - "/qui-se-cache-derriere-tes-ecrans/"
   - title: Projets collectifs
     slug: projets-collectifs
     target: ''
@@ -319,30 +289,49 @@ items:
     - "/les-actions/connaissance/les-livres-made-in-leve-les-yeux/"
     - "/les-actions/connaissance/notes-de-lecture/"
     - "/les-actions/connaissance/points-de-vue/"
-  - title: Fédérer
-    slug: federer
+  - title: Outils pédagogiques
+    slug: outils-pedagogiques
     target: ''
     kind: blank
     new_tab: false
     children:
-    - title: Le Collectif Attention
-      slug: le-collectif-attention
-      target: "/les-actions/federer/collectif-attention/"
+    - title: 'Qui se cache derrière tes écrans ? '
+      slug: qui-se-cache-derriere-tes-ecrans
+      target: "/qui-se-cache-derriere-tes-ecrans/"
       kind: page
       new_tab: false
       children: []
       descendants_targets: []
-      path: "/pages/les-actions/federer/collectif-attention"
-      file: content/fr/pages/les-actions/federer/collectif-attention/_index.html
+      path: "/pages/qui-se-cache-derriere-tes-ecrans"
+      file: content/fr/pages/qui-se-cache-derriere-tes-ecrans/_index.html
+    - title: Le jeu Deconnexio
+      slug: le-jeu-deconnexio
+      target: "/lassociation/deconnexio/"
+      kind: page
+      new_tab: false
+      children: []
+      descendants_targets: []
+      path: "/pages/lassociation/deconnexio"
+      file: content/fr/pages/lassociation/deconnexio/_index.html
+    - title: Références et pédagogie
+      slug: references-et-pedagogie
+      target: "/les-actions/sensibiliser/references-et-pedagogie/"
+      kind: page
+      new_tab: false
+      children: []
+      descendants_targets: []
+      path: "/pages/les-actions/sensibiliser/references-et-pedagogie"
+      file: content/fr/pages/les-actions/sensibiliser/references-et-pedagogie/_index.html
     descendants_targets:
-    - "/les-actions/federer/collectif-attention/"
+    - "/lassociation/deconnexio/"
+    - "/les-actions/sensibiliser/references-et-pedagogie/"
+    - "/qui-se-cache-derriere-tes-ecrans/"
   descendants_targets:
   - ''
   - "/lassociation/deconnexio/"
   - "/les-actions/connaissance/les-livres-made-in-leve-les-yeux/"
   - "/les-actions/connaissance/notes-de-lecture/"
   - "/les-actions/connaissance/points-de-vue/"
-  - "/les-actions/federer/collectif-attention/"
   - "/les-actions/sensibiliser/conferences/"
   - "/les-actions/sensibiliser/entreprises/"
   - "/les-actions/sensibiliser/les-ateliers-pour-les-parents/"
@@ -363,6 +352,15 @@ items:
   descendants_targets: []
   path: "/pages/lassociation/newsletter"
   file: content/fr/pages/lassociation/newsletter/_index.html
+- title: Le Collectif Attention
+  slug: le-collectif-attention
+  target: "/les-actions/federer/collectif-attention/"
+  kind: page
+  new_tab: false
+  children: []
+  descendants_targets: []
+  path: "/pages/les-actions/federer/collectif-attention"
+  file: content/fr/pages/les-actions/federer/collectif-attention/_index.html
 - title: L'agenda
   slug: l-agenda
   target: "/agenda/"
